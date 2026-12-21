@@ -3,8 +3,8 @@
 
 Hello! My name is Nitin Kumar.
 
-This is my personal portfolio website. I created
-this project to practice my web development skills.
+This is my personal portfolio website. I created this project
+to practice my web development skills.
 
 ## About Project
 
@@ -20,6 +20,7 @@ skills, projects and contact section.
 ## Features
 
 - Simple and clean design
+- Profile photo
 - Responsive layout
 - Mobile navigation menu
 - About section
