@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nitin Kumar | Personal Portfolio</title>
+    <title>Nitin Kumar | Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -14,234 +14,201 @@
         <nav class="navbar">
             <h2 class="logo">Nitin<span>.</span></h2>
 
-            <ul class="nav-links" id="navLinks">
+            <button id="menuBtn" class="menu-btn">☰</button>
+
+            <ul id="navMenu">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
-
-            <button class="menu-btn" id="menuBtn">☰</button>
         </nav>
     </header>
 
     <!-- Home Section -->
-    <section class="home" id="home">
-
-        <div class="home-content">
-
-            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
-
-            <h1>Hello, I'm <span>Nitin Kumar</span></h1>
-
-            <h2>I'm a BCA Student</h2>
+    <section id="home" class="home">
+        <div class="home-text">
+            <h3>Hello, I'm</h3>
+            <h1>Nitin Kumar Prajapati</h1>
+            <h2>BCA Student</h2>
 
             <p>
-                I am learning web development and building
-                simple and useful websites. I enjoy learning
-                new technologies and improving my coding skills.
+                I am a BCA student interested in technology,
+                programming and web development. I enjoy learning
+                new skills and building useful projects.
             </p>
 
-            <div class="home-buttons">
-                <a href="#projects" class="btn">View My Work</a>
-                <a href="#contact" class="btn btn-outline">Contact Me</a>
-            </div>
-
+            <a href="#projects" class="btn">View Projects</a>
+            <a href="#contact" class="btn btn2">Contact Me</a>
         </div>
 
-        <div class="home-image">
-
+        <div class="home-img">
             <img src="photo_under_1MB.jpg"
-            alt="Nitin Kumar Profile Photo"
-            class="profile-photo">
-
+                 alt="Nitin Kumar Prajapati">
         </div>
-
     </section>
 
     <!-- About Section -->
-    <section class="section" id="about">
+    <section id="about" class="section">
+        <h2 class="heading">About <span>Me</span></h2>
 
-        <h2 class="section-title">About Me</h2>
+        <div class="about-text">
+            <h3>BCA Student & Technology Learner</h3>
 
-        <div class="about-content">
+            <p>
+                My name is Nitin Kumat. I am currently
+                pursuing Bachelor of Computer Applications (BCA).
+                I have an interest in computer science, programming
+                and modern technologies.
 
-            <div>
-                <h3>A Little About Myself</h3>
+                I am learning HTML, CSS, JavaScript and Python.
+                I also have basic knowledge of Git and GitHub.
 
-                <p>
-                    My name is Nitin Kumar. I am a Bachelor of
-                    Computer Applications (BCA) student.
-
-                    I am interested in web development and
-                    programming. I am currently learning HTML,
-                    CSS, JavaScript, C and Python.
-
-                    My goal is to become a skilled web developer
-                    and work on real-world projects.
-                </p>
-            </div>
-
-            <div class="about-info">
-
-                <p><strong>Name:</strong> Nitin Kumar</p>
-
-                <p><strong>Education:</strong> BCA</p>
-
-                <p><strong>Location:</strong> Kanpur, India</p>
-
-                <p><strong>Interest:</strong> Web Development</p>
-
-            </div>
-
+                My goal is to improve my technical knowledge,
+                gain practical experience and work on real-world
+                projects. I am looking for opportunities where
+                I can learn, contribute and grow professionally.
+            </p>
         </div>
-
     </section>
 
     <!-- Skills Section -->
-    <section class="section skills-section" id="skills">
-
-        <h2 class="section-title">My Skills</h2>
-
-        <p class="section-description">
-            These are the technologies I am learning and practicing.
-        </p>
+    <section id="skills" class="section">
+        <h2 class="heading">My <span>Skills</span></h2>
 
         <div class="skills-container">
 
             <div class="skill-box">
-                <h3>HTML</h3>
-                <p>Learning webpage structure and elements.</p>
+                <h3>HTML5</h3>
+                <p>Basic web page structure and HTML elements.</p>
             </div>
 
             <div class="skill-box">
-                <h3>CSS</h3>
-                <p>Learning styling and responsive design.</p>
+                <h3>CSS3</h3>
+                <p>Styling, layouts and responsive web design.</p>
             </div>
 
             <div class="skill-box">
                 <h3>JavaScript</h3>
-                <p>Learning basic programming and interactivity.</p>
+                <p>Basic programming and website interactions.</p>
             </div>
 
             <div class="skill-box">
                 <h3>Python</h3>
-                <p>Learning basic programming concepts.</p>
-            </div>
-
-            <div class="skill-box">
-                <h3>C Language</h3>
-                <p>Practicing basic programming concepts.</p>
+                <p>Basic Python programming and logic.</p>
             </div>
 
             <div class="skill-box">
                 <h3>Git & GitHub</h3>
-                <p>Learning version control and project hosting.</p>
+                <p>Basic version control and code management.</p>
             </div>
 
         </div>
-
     </section>
 
     <!-- Projects Section -->
-    <section class="section" id="projects">
-
-        <h2 class="section-title">My Projects</h2>
-
-        <p class="section-description">
-            Some projects I have worked on.
-        </p>
+    <section id="projects" class="section">
+        <h2 class="heading">My <span>Projects</span></h2>
 
         <div class="projects-container">
 
-            <div class="project-card">
-
-                <h3>Daily GK Quiz App</h3>
-
+            <div class="project-box">
+                <h3>Personal Portfolio Website</h3>
                 <p>
-                    A quiz application where users can practice
-                    general knowledge questions.
+                    A responsive personal portfolio website
+                    made using HTML, CSS and JavaScript.
                 </p>
-
-                <p class="project-tech">Technology: Android App</p>
-
-                <a href="#" class="project-link">Project Details</a>
-
+                <div class="project-links">
+                    <a href="#" target="_blank">Live Demo</a>
+                    <a href="#" target="_blank">GitHub Code</a>
+                </div>
             </div>
 
-            <div class="project-card">
-
-                <h3>Personal Portfolio</h3>
-
+            <div class="project-box">
+                <h3>Project Two</h3>
                 <p>
-                    A personal website to show my skills,
-                    education and development projects.
+                    Add your project description here.
+                    You can explain the technologies used.
                 </p>
-
-                <p class="project-tech">HTML, CSS, JavaScript</p>
-
-                <a href="#home" class="project-link">View Project</a>
-
+                <div class="project-links">
+                    <a href="#" target="_blank">Live Demo</a>
+                    <a href="#" target="_blank">GitHub Code</a>
+                </div>
             </div>
 
-            <div class="project-card">
-
-                <h3>More Projects Coming Soon</h3>
-
+            <div class="project-box">
+                <h3>Project Three</h3>
                 <p>
-                    I am working on new projects to improve
-                    my programming and development skills.
+                    Add details about another project
+                    that you have created.
                 </p>
-
-                <p class="project-tech">Learning and Practicing</p>
-
-                <a href="#contact" class="project-link">Contact Me</a>
-
+                <div class="project-links">
+                    <a href="#" target="_blank">Live Demo</a>
+                    <a href="#" target="_blank">GitHub Code</a>
+                </div>
             </div>
 
         </div>
-
     </section>
 
     <!-- Contact Section -->
-    <section class="section contact-section" id="contact">
+    <section id="contact" class="section">
+        <h2 class="heading">Contact <span>Me</span></h2>
 
-        <h2 class="section-title">Contact Me</h2>
+        <div class="contact-info">
+            <p>
+                Email:
+                <a href="mailto: np3243610@gmail.com">
+                    np3243610@gmail.com
+                </a>
+            </p>
 
-        <p class="section-description">
-            Feel free to contact me for opportunities or collaboration.
-        </p>
+            <p>
+                Phone:
+                <a href="tel:+91 8081370138">
+                    +91 8081370138
+                </a>
+            </p>
+
+            <p>
+                LinkedIn:
+                <a href="https://www.linkedin.com/in/nitinkumar-tech"
+                   target="_blank">
+                    My LinkedIn
+                </a>
+            </p>
+
+            <p>
+                GitHub:
+                <a href="https://github.com/Nitin-Prajapati80"
+                   target="_blank">
+                    My GitHub
+                </a>
+            </p>
+        </div>
 
         <form id="contactForm">
+            <input type="text" id="name" placeholder="Your Name">
 
-            <input type="text" id="name"
-            placeholder="Your Name" required>
-
-            <input type="email" id="email"
-            placeholder="Your Email" required>
+            <input type="email" id="email" placeholder="Your Email">
 
             <textarea id="message"
-            placeholder="Your Message" rows="5" required></textarea>
+                placeholder="Write your message"></textarea>
 
             <button type="submit" class="btn">Send Message</button>
-
         </form>
-
-        <p id="formMessage"></p>
 
     </section>
 
     <!-- Footer -->
     <footer>
-
-        <p>© 2026 Nitin Kumar. All Rights Reserved.</p>
-
-        <p>Made with HTML, CSS and JavaScript.</p>
-
+        <p>
+            Copyright &copy; 2026 Nitin Kumar.
+            All Rights Reserved.
+        </p>
     </footer>
 
     <script src="script.js"></script>
-
 </body>
 </html>
