@@ -1,51 +1,40 @@
 
 // Mobile Menu
 let menuBtn = document.getElementById("menuBtn");
-let navLinks = document.getElementById("navLinks");
+let navMenu = document.getElementById("navMenu");
 
 menuBtn.addEventListener("click", function() {
-
-    navLinks.classList.toggle("active");
-
+    navMenu.classList.toggle("show");
 });
 
 // Close menu after clicking a link
-let navItems = document.querySelectorAll(".nav-links a");
+let navLinks = navMenu.getElementsByTagName("a");
 
-for (let i = 0; i < navItems.length; i++) {
-
-    navItems[i].addEventListener("click", function() {
-
-        navLinks.classList.remove("active");
-
+for (let i = 0; i < navLinks.length; i++) {
+    navLinks[i].addEventListener("click", function() {
+        navMenu.classList.remove("show");
     });
-
 }
-
 
 // Contact Form
 let contactForm = document.getElementById("contactForm");
 
-let formMessage = document.getElementById("formMessage");
-
 contactForm.addEventListener("submit", function(event) {
-
     event.preventDefault();
 
-    let name = document.getElementById("name").value;
-    let email = document.getElementById("email").value;
-    let message = document.getElementById("message").value;
+    let name = document.getElementById("name").value.trim();
+    let email = document.getElementById("email").value.trim();
+    let message = document.getElementById("message").value.trim();
 
-    if (name == "" || email == "" || message == "") {
-
-        formMessage.innerText = "Please fill all the fields.";
-
-    } else {
-
-        formMessage.innerText = "Thank you " + name + "! Your message has been entered successfully.";
+    if (name === "" || email === "" || message === "") {
+        alert("Please fill all the fields.");
+    }
+    else if (!email.includes("@") || !email.includes(".")) {
+        alert("Please enter a valid email address.");
+    }
+    else {
+        alert("Thank you " + name + "! Your message has been submitted.");
 
         contactForm.reset();
-
     }
-
 });
