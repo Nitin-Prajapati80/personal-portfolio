@@ -147,18 +147,12 @@ header {
     align-items: center;
 }
 
-.profile-circle {
+.profile-photo {
     width: 260px;
     height: 260px;
-    background-color: #dbeafe;
-    border: 8px solid #bfdbfe;
     border-radius: 50%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    font-size: 65px;
-    font-weight: bold;
-    color: #1d4ed8;
+    object-fit: cover;
+    border: 8px solid #bfdbfe;
 }
 
 /* Common Sections */
@@ -370,10 +364,9 @@ footer p {
         justify-content: center;
     }
 
-    .profile-circle {
+    .profile-photo {
         width: 200px;
         height: 200px;
-        font-size: 50px;
     }
 
     .about-content {
